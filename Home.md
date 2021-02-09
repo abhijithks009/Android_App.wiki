@@ -23,8 +23,11 @@ Thanks to FinTrack's multiple currency approach, you can easily use the app to t
 - Handy Filters feature to crawl through the data
 - Help Menu
 
+**Specifications**
+- Development Environment: Android Studio
+- gradle: 3.6.2
+- Minimum SDK Version: 24
+- Compiled SDK Version: 29
+
 **Contributors**
-- Abhijith KS
-- Vignesh MV
-- Remona Josemon
-- Shah Zaib Sajjad
+Abhijith KS | Vignesh MV | Remona Josemon | Shah Zaib Sajjad
