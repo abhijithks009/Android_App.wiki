@@ -1,4 +1,4 @@
-#FinTrack Money Control Application
+# FinTrack Money Control Application
 
 **What is FinTrack?**
 
